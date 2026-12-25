@@ -1,163 +1,94 @@
-# Hey, I'm Girish Kusanuramath 👋
+# Girish Kusanuramath
 
-### Computer Science Engineering Undergraduate | Aspiring AI/ML Engineer
+I’m pursuing a B.E. in Computer Science and Engineering and expect to graduate in **2028**. I’m looking for **AI/ML engineering internships** and am also open to software development roles.
 
-Building practical AI/ML systems and software engineering projects, with interests in Machine Learning, Generative AI, LLM Engineering, privacy-preserving ML and backend development.
+I build retrieval and evaluation tools in Python. When a language model cites a source, I want to know whether the passage supports its answer.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://girish-kusanuramath-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GIRISHKUSANURAMATH)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/girish-kusanuramath/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/girish__kusanuramath/)
+[Portfolio](https://girish-kusanuramath-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/girish-kusanuramath/) · [All repositories](https://github.com/GIRISHKUSANURAMATH?tab=repositories)
 
----
+## Technical skills
 
-## 👨‍💻 About Me
+<p align="center">
+<img alt="Python" src="profile-assets/python.svg">
+<img alt="SQL" src="profile-assets/sql.svg">
+<img alt="JavaScript" src="profile-assets/javascript.svg">
+<img alt="TypeScript" src="profile-assets/typescript.svg">
+<img alt="NumPy" src="profile-assets/numpy.svg">
+<img alt="scikit-learn" src="profile-assets/scikit-learn.svg">
+<img alt="XGBoost" src="profile-assets/xgboost.svg">
+<img alt="PyTorch" src="profile-assets/pytorch.svg">
+<img alt="FastAPI" src="profile-assets/fastapi.svg">
+<img alt="SQLite" src="profile-assets/sqlite.svg">
+<img alt="Git" src="profile-assets/git.svg">
+<img alt="GitHub" src="profile-assets/github.svg">
+</p>
 
-I'm a Computer Science and Engineering undergraduate interested in Artificial Intelligence, Machine Learning and Software Development.
+**Testing** · pytest and Vitest
 
-I enjoy building systems from the ground up, understanding how they work internally, and turning technical ideas into practical applications.
+## Featured projects
 
-- 🎓 Pursuing B.E. in Computer Science and Engineering.
-- 🤖 Focused on AI, Machine Learning, Generative AI and LLM-based applications.
-- 🧠 Exploring Retrieval-Augmented Generation (RAG), LLM evaluation and privacy-preserving machine learning.
-- 🐍 Building projects primarily with Python.
-- 🛠️ Interested in backend engineering, databases, testing and system design.
-- 🌱 Continuously learning through hands-on projects and experimentation.
-- 🤝 Open to internships, collaborations and interesting technical challenges.
+### [HybridRAG](https://github.com/GIRISHKUSANURAMATH/HybridRAG-Hybrid-Retrieval-Augmented-Generation)
 
----
+Compare BM25, dense retrieval and reciprocal rank fusion. The [evaluation script](https://github.com/GIRISHKUSANURAMATH/HybridRAG-Hybrid-Retrieval-Augmented-Generation/blob/main/scripts/evaluate.py) measures ranking quality and flags invalid citations. Some valid paraphrases still go unanswered.
 
-## 🧰 Tech Stack
+### [AI-Driven Threat Detection System](https://github.com/GIRISHKUSANURAMATH/AI-Driven-Threat-Detection-System)
 
-**Programming Languages**
+A provisional XGBoost model flags network flows for review in a React dashboard backed by FastAPI. Review the [classifier metrics](https://github.com/GIRISHKUSANURAMATH/AI-Driven-Threat-Detection-System/blob/main/ml/threat_ml/evaluate.py) for recall and false positives.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+### [EVALS](https://github.com/GIRISHKUSANURAMATH/EVALS)
 
-**AI / Machine Learning**
+Turn LLM logs into evaluation datasets. Follow the [synthetic examples](https://github.com/GIRISHKUSANURAMATH/EVALS/tree/main/sample_data) through the [answer generator](https://github.com/GIRISHKUSANURAMATH/EVALS/blob/main/backend/app/evaluation/generator.py) to see which suggestions need human review.
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+### [Privora](https://github.com/GIRISHKUSANURAMATH/Privora)
 
-**Generative AI & LLM Engineering**
+Explore differential privacy in PyTorch. The [federated averaging simulator](https://github.com/GIRISHKUSANURAMATH/Privora/blob/main/backend/ppml/core/federated/fedavg.py) runs multiple clients in a single process.
 
-![RAG](https://img.shields.io/badge/RAG-412991?style=flat-square)
-![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-6A5ACD?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-5B4BDB?style=flat-square)
-![LoRA](https://img.shields.io/badge/LoRA-FF6F00?style=flat-square)
+### [PyDB](https://github.com/GIRISHKUSANURAMATH/PyDB-Database-From-Scratch)
 
-**Backend & Frontend Development**
+A Python database with SQL, B+ trees and write-ahead logging. The [crash recovery demo](https://github.com/GIRISHKUSANURAMATH/PyDB-Database-From-Scratch/blob/main/examples/crash_recovery_demo.py) shows what happens to committed and pending writes after an interruption.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+### [TracePack](https://github.com/GIRISHKUSANURAMATH/tracepack)
 
-**Development Tools & Testing**
+Compare [recorded and replayed errors](https://github.com/GIRISHKUSANURAMATH/tracepack/blob/main/examples/replay.json) from a synthetic checkout failure. This browser debugging toolkit supports local replay of native button clicks in its [developer preview](https://github.com/GIRISHKUSANURAMATH/tracepack/releases/tag/v0.1.0).
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+## GitHub activity
 
----
+Select a card to view it at full size. Figures may be cached.
 
-## 🚀 Featured Projects
+<p align="center">
+  <a href="https://github-readme-stats.vercel.app/api?username=GIRISHKUSANURAMATH&amp;theme=github_dark&amp;hide_rank=true&amp;custom_title=GitHub%20stats&amp;card_width=280&amp;disable_animations=true"><img src="https://github-readme-stats.vercel.app/api?username=GIRISHKUSANURAMATH&amp;theme=github_dark&amp;hide_rank=true&amp;custom_title=GitHub%20stats&amp;card_width=280&amp;disable_animations=true" alt="GitHub statistics"></a>
+</p>
 
-### 1. [AI-Driven Threat Detection System](https://github.com/GIRISHKUSANURAMATH/AI-Driven-Threat-Detection-System)
+<p align="center">
+  <a href="https://github-readme-stats.vercel.app/api/top-langs/?username=GIRISHKUSANURAMATH&amp;theme=github_dark&amp;card_width=280&amp;langs_count=5&amp;disable_animations=true"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GIRISHKUSANURAMATH&amp;theme=github_dark&amp;card_width=280&amp;langs_count=5&amp;disable_animations=true" alt="Top languages by code size"></a>
+</p>
 
-A network threat detection system built using XGBoost and the UNSW-NB15 dataset, featuring leakage-aware evaluation, a FastAPI backend and a React security dashboard for alert investigation.
+<p align="center">
+  <a href="https://streak-stats.demolab.com/?user=GIRISHKUSANURAMATH&amp;theme=github-dark-blue&amp;card_width=280&amp;hide_total_contributions=true&amp;disable_animations=true"><img src="https://streak-stats.demolab.com/?user=GIRISHKUSANURAMATH&amp;theme=github-dark-blue&amp;card_width=280&amp;hide_total_contributions=true&amp;disable_animations=true" alt="Current and longest contribution streaks"></a>
+</p>
 
-**Evaluation Results:**
-- Attack Recall: 98.06%
-- False-Positive Rate: 27.83%
-- Evaluation Dataset: UNSW-NB15 test set.
+Language shares reflect code size across the five languages shown. Streaks count consecutive days with contributions.
 
-**Status:** Provisional research model — lab evaluation only, not production-validated. Alerts are investigation leads, not confirmed security incidents.
+## More projects
 
-**Technologies:** Python · XGBoost · FastAPI · React · Machine Learning · Network Security
+**Search and agents**
 
-### 2. [HybridRAG – Hybrid Retrieval-Augmented Generation](https://github.com/GIRISHKUSANURAMATH/HybridRAG-Hybrid-Retrieval-Augmented-Generation)
+- [LLMOps Semantic Cache](https://github.com/GIRISHKUSANURAMATH/LLMops-semantic-cache)
+- [Private Search Engine](https://github.com/GIRISHKUSANURAMATH/Build-your-own-private-search-engine)
+- [Evo-Agent](https://github.com/GIRISHKUSANURAMATH/Evo-Agent)
 
-A hybrid retrieval system combining sparse and dense retrieval techniques with Reciprocal Rank Fusion (RRF) to improve document retrieval for LLM-powered applications.
+**Machine learning and NLP**
 
-**Technologies:** Python · RAG · BM25 · Dense Embeddings · RRF
+- [Neural Network From Scratch](https://github.com/GIRISHKUSANURAMATH/neural-network-from-scratch)
+- [FineTune-SQL](https://github.com/GIRISHKUSANURAMATH/FineTune-SQL)
+- [NOVA NLG Platform](https://github.com/GIRISHKUSANURAMATH/NOVA-NLG-Platform)
 
-### 3. [Privora – Privacy-Preserving Machine Learning Framework](https://github.com/GIRISHKUSANURAMATH/Privora)
+**Software development**
 
-A machine learning framework exploring privacy-preserving training techniques, including differential privacy and federated learning.
-
-**Technologies:** Python · PyTorch · Opacus · Federated Learning · FastAPI
-
-### 4. [EVALS – LLM Evaluation Framework](https://github.com/GIRISHKUSANURAMATH/EVALS)
-
-An evaluation-focused project designed to test and assess LLM application behavior through structured datasets and automated evaluation workflows.
-
-**Technologies:** Python · LLM Evaluation · SQLAlchemy · pytest
-
-### 5. [LLMOps – Semantic Cache](https://github.com/GIRISHKUSANURAMATH/LLMops-semantic-cache)
-
-A semantic caching project exploring similarity-based response reuse to reduce repeated LLM processing and improve application efficiency.
-
-**Technologies:** Python · Semantic Search · Embeddings · LLMOps
-
-### 6. [PyDB – Database From Scratch](https://github.com/GIRISHKUSANURAMATH/PyDB-Database-From-Scratch)
-
-An implementation-focused database project exploring the internal concepts and engineering principles behind database systems.
-
-**Technologies:** Python · Database Internals · Storage · Testing
-
-### 7. [PyRedis – Redis-like In-Memory Database](https://github.com/GIRISHKUSANURAMATH/PyRedis-Redis-like-in-memory-database)
-
-A Redis-inspired in-memory database implementation built to explore data structures, command execution and database behavior.
-
-**Technologies:** Python · Data Structures · In-Memory Storage
+- [MCP Weather Server](https://github.com/GIRISHKUSANURAMATH/mcp-weather-server)
+- [Redis-inspired Python store](https://github.com/GIRISHKUSANURAMATH/Build-your-own-redis-in-python)
+- [AI Virtual Assistant](https://github.com/GIRISHKUSANURAMATH/AI-Virtual-Assistant)
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GIRISHKUSANURAMATH&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GIRISHKUSANURAMATH&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=GIRISHKUSANURAMATH&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-- Deepening my understanding of Machine Learning and Deep Learning.
-- Exploring Generative AI, RAG architectures and LLM evaluation.
-- Building reliable and testable AI-powered applications.
-- Strengthening Data Structures and Algorithms.
-- Improving software engineering and backend development skills.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, AI/ML enthusiasts and people working on meaningful technical projects.
-
-- 🌐 **Portfolio:** [girish-kusanuramath-portfolio.vercel.app](https://girish-kusanuramath-portfolio.vercel.app/)
-- 💼 **LinkedIn:** [Girish Kusanuramath](https://www.linkedin.com/in/girish-kusanuramath/)
-- 💻 **GitHub:** [GIRISHKUSANURAMATH](https://github.com/GIRISHKUSANURAMATH)
-- 📸 **Instagram:** [@girish__kusanuramath](https://www.instagram.com/girish__kusanuramath/)
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile! 👋
-
-*Learning, building, experimenting, and improving — one project at a time.*
-
-</div>
+[GitHub](https://github.com/GIRISHKUSANURAMATH) · [Site repo](https://github.com/GIRISHKUSANURAMATH/Girish-Kusanuramath-portfolio) · [Profile repo](https://github.com/GIRISHKUSANURAMATH/GIRISHKUSANURAMATH)
