@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="36" viewBox="0 0 274 36">
+<title>GitHub — Explore my projects</title>
+<rect y="1" width="274" height="31" rx="5" fill="#6340bd"/>
+<path d="M5 1H114V32H5Q0 32 0 27V6Q0 1 5 1" fill="#202634"/>
+<g transform="translate(9 7.5) scale(.75)" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"><path fill="white" stroke="none" d="M12 1a11 11 0 0 0-3.5 21.4c.6.1.8-.2.8-.5v-2.1c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.2-5.1-5.5 0-1.2.4-2.2 1.2-3-.1-.3-.5-1.5.1-3 0 0 .9-.3 3.1 1.1a11 11 0 0 1 5.6 0C17 5 18 5.3 18 5.3c.6 1.5.2 2.7.1 3 .8.8 1.2 1.8 1.2 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.2v2.9c0 .3.2.6.8.5A11 11 0 0 0 12 1Z"/></g>
+<g font-family="Arial, sans-serif" font-weight="700" fill="white"><text x="33" y="20.5" font-size="11.5" letter-spacing=".5">GITHUB</text><text x="194.0" y="21" font-size="13" text-anchor="middle">Explore my projects</text></g></svg>

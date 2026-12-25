@@ -6,7 +6,11 @@ I’m pursuing a B.E. in Computer Science and Engineering and expect to graduate
 
 I build Python tools for retrieval and generative AI evaluation. When a language model cites a source, I want to know whether the passage supports its answer.
 
-[GitHub](https://github.com/GIRISHKUSANURAMATH) · [Instagram](https://www.instagram.com/girish__kusanuramath/) · [Portfolio](https://girish-kusanuramath-portfolio.vercel.app/) · [Activity](https://github.com/GIRISHKUSANURAMATH#js-contribution-activity-description)
+[![Instagram — Follow](profile-assets/cta-instagram.svg)](https://www.instagram.com/girish__kusanuramath/)
+[![LinkedIn — Connect](profile-assets/cta-linkedin.svg)](https://www.linkedin.com/in/girish-kusanuramath/)
+[![Portfolio — Visit my portfolio](profile-assets/cta-portfolio.svg)](https://girish-kusanuramath-portfolio.vercel.app/)
+[![GitHub — Explore my projects](profile-assets/cta-github.svg)](https://github.com/GIRISHKUSANURAMATH)
+[![Activity — View my contributions](profile-assets/cta-activity.svg)](https://github.com/GIRISHKUSANURAMATH#js-contribution-activity-description)
 
 ![Python](profile-assets/python.svg) ![NumPy](profile-assets/numpy.svg) ![PyTorch](profile-assets/pytorch.svg) ![RAG](profile-assets/rag.svg) ![LLMs](profile-assets/llms.svg) ![LoRA](profile-assets/lora.svg)
 
@@ -89,5 +93,3 @@ The streak card reports **total contributions from December 27, 2024 to the pres
 ---
 
 [All repositories](https://github.com/GIRISHKUSANURAMATH?tab=repositories) · [Site repo](https://github.com/GIRISHKUSANURAMATH/Girish-Kusanuramath-portfolio) · [Profile repo](https://github.com/GIRISHKUSANURAMATH/GIRISHKUSANURAMATH)
-
-LinkedIn · `https://www.linkedin.com/in/girish-kusanuramath/`
